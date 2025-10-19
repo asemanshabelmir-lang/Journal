@@ -8,5 +8,5 @@
   position: relative;
 }
 .rootselect {
-  color: #000000;
+  color: var(--token-sl77JObdzcaz);
 }

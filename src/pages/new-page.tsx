@@ -2,9 +2,9 @@
 // This file is owned by you, feel free to edit as you see fit.
 import * as React from "react";
 import { PageParamsProvider as PageParamsProvider__ } from "@plasmicapp/react-web/lib/host";
-import GlobalContextsProvider from "../../components/plasmic/applicant_tracking_system/PlasmicGlobalContextsProvider";
+import GlobalContextsProvider from "../../components/plasmic/website_starter/PlasmicGlobalContextsProvider";
 
-import { PlasmicNewPage } from "../../components/plasmic/applicant_tracking_system/PlasmicNewPage";
+import { PlasmicNewPage } from "../../components/plasmic/journal/PlasmicNewPage";
 import { useRouter } from "next/router";
 
 function NewPage() {

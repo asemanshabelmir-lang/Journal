@@ -27916,7 +27916,7 @@
     {
       "projectId": "52K7GWKZcCo6aFrZqDHdPd",
       "projectApiToken": "uPs2QP2Sij9cjR8Iz467XKhP14tBZcSA689xRXeglAkSqM2p46I76seXsSpSuChcvXLjxqPYHypl1QgQ7uA",
-      "projectName": "Website starter",
+      "projectName": "journal ",
       "version": "latest",
       "cssFilePath": "plasmic/website_starter/plasmic.module.css",
       "components": [
@@ -28050,6 +28050,490 @@
           "cssFilePath": "plasmic/website_starter/PlasmicButton.module.css",
           "scheme": "blackbox",
           "componentType": "component"
+        },
+        {
+          "id": "_YAN6CYpXJfv",
+          "name": "Dashboard",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicDashboard.tsx",
+          "importSpec": {
+            "modulePath": "../src/pages/dashboard.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicDashboard.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/dashboard"
+        },
+        {
+          "id": "KC36x1gfXpwc",
+          "name": "LoginAndSingin",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicLoginAndSingin.tsx",
+          "importSpec": {
+            "modulePath": "LoginAndSingin.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicLoginAndSingin.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "FvNJ12OCzQKM",
+          "name": "Button2",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicButton2.tsx",
+          "importSpec": {
+            "modulePath": "Button2.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicButton2.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "y6l5AfECwzhR",
+          "name": "Label",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicLabel.tsx",
+          "importSpec": {
+            "modulePath": "Label.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicLabel.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "l5KvUlRQuHmz",
+          "name": "Checkbox",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicCheckbox.tsx",
+          "importSpec": {
+            "modulePath": "Checkbox.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicCheckbox.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "R3D8DQfpTVbo",
+          "name": "Description",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicDescription.tsx",
+          "importSpec": {
+            "modulePath": "Description.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicDescription.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "g8BUYAqggChc",
+          "name": "CheckboxGroup",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicCheckboxGroup.tsx",
+          "importSpec": {
+            "modulePath": "CheckboxGroup.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicCheckboxGroup.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "RdXBB9z2qg6x",
+          "name": "Radio",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicRadio.tsx",
+          "importSpec": {
+            "modulePath": "Radio.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicRadio.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "4dApviycDP6f",
+          "name": "RadioGroup",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicRadioGroup.tsx",
+          "importSpec": {
+            "modulePath": "RadioGroup.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicRadioGroup.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "ln6zVcwfMCGi",
+          "name": "MenuItem",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicMenuItem.tsx",
+          "importSpec": {
+            "modulePath": "MenuItem.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicMenuItem.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "MuD0ucAghla4",
+          "name": "MenuSection",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicMenuSection.tsx",
+          "importSpec": {
+            "modulePath": "MenuSection.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicMenuSection.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "UpbTNxwujArP",
+          "name": "MenuPopover",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicMenuPopover.tsx",
+          "importSpec": {
+            "modulePath": "MenuPopover.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicMenuPopover.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "7Tpkj_BIyPd7",
+          "name": "Select",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicSelect.tsx",
+          "importSpec": {
+            "modulePath": "Select.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicSelect.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "ihw6RrMyloO_",
+          "name": "Combobox",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicCombobox.tsx",
+          "importSpec": {
+            "modulePath": "Combobox.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicCombobox.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "1DcCWsUvZQTr",
+          "name": "Switch",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicSwitch.tsx",
+          "importSpec": {
+            "modulePath": "Switch.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicSwitch.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "sbWHSoOCFt4I",
+          "name": "TextInput",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicTextInput.tsx",
+          "importSpec": {
+            "modulePath": "TextInput.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicTextInput.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "eFPMjEoqWkBo",
+          "name": "TextAreaInput",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicTextAreaInput.tsx",
+          "importSpec": {
+            "modulePath": "TextAreaInput.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicTextAreaInput.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "CfmR37A0bVoT",
+          "name": "TextField",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicTextField.tsx",
+          "importSpec": {
+            "modulePath": "TextField.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicTextField.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "6FPvp08v5GQ1",
+          "name": "SliderThumb",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicSliderThumb.tsx",
+          "importSpec": {
+            "modulePath": "SliderThumb.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicSliderThumb.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "1njDw5VZuliQ",
+          "name": "Slider",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicSlider.tsx",
+          "importSpec": {
+            "modulePath": "Slider.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicSlider.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "IMU-3wAazugF",
+          "name": "RangeSlider",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicRangeSlider.tsx",
+          "importSpec": {
+            "modulePath": "RangeSlider.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicRangeSlider.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "65kpCNRZ6lhj",
+          "name": "Modal",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicModal.tsx",
+          "importSpec": {
+            "modulePath": "Modal.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicModal.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "VS5cWK95DMgv",
+          "name": "OverlayArrow",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicOverlayArrow.tsx",
+          "importSpec": {
+            "modulePath": "OverlayArrow.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicOverlayArrow.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "6pU_Ew3bLoBg",
+          "name": "Popover",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicPopover.tsx",
+          "importSpec": {
+            "modulePath": "Popover.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicPopover.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "KT-402Hq0cBe",
+          "name": "Drawer",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicDrawer.tsx",
+          "importSpec": {
+            "modulePath": "Drawer.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicDrawer.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "yLMzxDzeD66c",
+          "name": "Tooltip",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicTooltip.tsx",
+          "importSpec": {
+            "modulePath": "Tooltip.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicTooltip.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "ZkIN7fkBAsHc",
+          "name": "NewPage",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicNewPage.tsx",
+          "importSpec": {
+            "modulePath": "../src/pages/new-page.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicNewPage.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/new-page"
+        },
+        {
+          "id": "pDSD7EPXa2pe",
+          "name": "NewPage2",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicNewPage2.tsx",
+          "importSpec": {
+            "modulePath": "../src/pages/new-page-2.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicNewPage2.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/new-page-2"
+        },
+        {
+          "id": "PacJ9suPR1YR",
+          "name": "Header2",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicHeader2.tsx",
+          "importSpec": {
+            "modulePath": "Header2.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicHeader2.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "Bx3NprwA6uIV",
+          "name": "Main",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicMain.tsx",
+          "importSpec": {
+            "modulePath": "Main.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicMain.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "yB0xNZFXkops",
+          "name": "Loading",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicLoading.tsx",
+          "importSpec": {
+            "modulePath": "Loading.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicLoading.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "Q_DGGMF9UliB",
+          "name": "Empty",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicEmpty.tsx",
+          "importSpec": {
+            "modulePath": "Empty.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicEmpty.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "WuxKjo49xp4M",
+          "name": "MainJournal",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicMainJournal.tsx",
+          "importSpec": {
+            "modulePath": "MainJournal.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicMainJournal.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "0TJOiAnDQI7B",
+          "name": "Journals",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicJournals.tsx",
+          "importSpec": {
+            "modulePath": "Journals.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicJournals.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "tEOB4sT8Ya7E",
+          "name": "MainStrategy",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicMainStrategy.tsx",
+          "importSpec": {
+            "modulePath": "MainStrategy.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicMainStrategy.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "13muXQNDIb2i",
+          "name": "Radio2",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicRadio2.tsx",
+          "importSpec": {
+            "modulePath": "Radio2.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicRadio2.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "EgPPWZGx8w8h",
+          "name": "RadioGroup2",
+          "type": "managed",
+          "projectId": "52K7GWKZcCo6aFrZqDHdPd",
+          "renderModuleFilePath": "plasmic/journal/PlasmicRadioGroup2.tsx",
+          "importSpec": {
+            "modulePath": "RadioGroup2.tsx"
+          },
+          "cssFilePath": "plasmic/journal/PlasmicRadioGroup2.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
         }
       ],
       "icons": [
@@ -28142,6 +28626,101 @@
           "id": "JnuDXobTLJ7A",
           "name": "Line3Icon",
           "moduleFilePath": "plasmic/website_starter/icons/PlasmicIcon__Line3.tsx"
+        },
+        {
+          "id": "4hbUFaIPuqwL",
+          "name": "CheckIcon",
+          "moduleFilePath": "plasmic/journal/icons/PlasmicIcon__Check.tsx"
+        },
+        {
+          "id": "khqqFsX-_CcM",
+          "name": "MinusIcon",
+          "moduleFilePath": "plasmic/journal/icons/PlasmicIcon__Minus.tsx"
+        },
+        {
+          "id": "PdZEFQimVOjh",
+          "name": "TriangleFilledIcon",
+          "moduleFilePath": "plasmic/journal/icons/PlasmicIcon__TriangleFilled.tsx"
+        },
+        {
+          "id": "MjiANN9Rh2hL",
+          "name": "IconIcon",
+          "moduleFilePath": "plasmic/journal/icons/PlasmicIcon__Icon.tsx"
+        },
+        {
+          "id": "_ad8bH6_mHYK",
+          "name": "Icon2Icon",
+          "moduleFilePath": "plasmic/journal/icons/PlasmicIcon__Icon2.tsx"
+        },
+        {
+          "id": "_BjfCDqQ_LrW",
+          "name": "Icon3Icon",
+          "moduleFilePath": "plasmic/journal/icons/PlasmicIcon__Icon3.tsx"
+        },
+        {
+          "id": "6jpQIhTY8e8u",
+          "name": "Icon4Icon",
+          "moduleFilePath": "plasmic/journal/icons/PlasmicIcon__Icon4.tsx"
+        },
+        {
+          "id": "uiKtweEpl2hX",
+          "name": "Icon5Icon",
+          "moduleFilePath": "plasmic/journal/icons/PlasmicIcon__Icon5.tsx"
+        },
+        {
+          "id": "xcSIQsrFinre",
+          "name": "Icon6Icon",
+          "moduleFilePath": "plasmic/journal/icons/PlasmicIcon__Icon6.tsx"
+        },
+        {
+          "id": "simSrhXnAAC-",
+          "name": "Icon7Icon",
+          "moduleFilePath": "plasmic/journal/icons/PlasmicIcon__Icon7.tsx"
+        },
+        {
+          "id": "b32aNFfT8l51",
+          "name": "Routing2Icon",
+          "moduleFilePath": "plasmic/journal/icons/PlasmicIcon__Routing2.tsx"
+        },
+        {
+          "id": "AcaGY93XN0RA",
+          "name": "PresentionChartIcon",
+          "moduleFilePath": "plasmic/journal/icons/PlasmicIcon__PresentionChart.tsx"
+        },
+        {
+          "id": "egp441VNuXcV",
+          "name": "Note2Icon",
+          "moduleFilePath": "plasmic/journal/icons/PlasmicIcon__Note2.tsx"
+        },
+        {
+          "id": "SKnB6JfDXPOo",
+          "name": "CalendarIcon",
+          "moduleFilePath": "plasmic/journal/icons/PlasmicIcon__Calendar.tsx"
+        },
+        {
+          "id": "mf-Yxj0-b0wT",
+          "name": "CloseCircleIcon",
+          "moduleFilePath": "plasmic/journal/icons/PlasmicIcon__CloseCircle.tsx"
+        },
+        {
+          "id": "wPBYdX_oOpA4",
+          "name": "Line4Icon",
+          "moduleFilePath": "plasmic/journal/icons/PlasmicIcon__Line4.tsx"
+        },
+        {
+          "id": "G2chEGRRVGu7",
+          "name": "Icon8Icon",
+          "moduleFilePath": "plasmic/journal/icons/PlasmicIcon__Icon8.tsx"
+        },
+        {
+          "id": "TXEsXmyH1En6",
+          "name": "TickCircleIcon",
+          "moduleFilePath": "plasmic/journal/icons/PlasmicIcon__TickCircle.tsx"
+        },
+        {
+          "id": "nYfDLqJa8qpR",
+          "name": "Edit2Icon",
+          "moduleFilePath": "plasmic/journal/icons/PlasmicIcon__Edit2.tsx"
         }
       ],
       "images": [
@@ -28219,6 +28798,16 @@
           "id": "lGYMm3uHqSux",
           "name": "Rectangle 111",
           "filePath": "../public/plasmic/website_starter/images/rectangle111.png"
+        },
+        {
+          "id": "f1yEHL7PcHe_",
+          "name": "Empty 2",
+          "filePath": "../public/plasmic/journal/images/empty2.png"
+        },
+        {
+          "id": "uk7b3hyVDOcD",
+          "name": "Ellipse 3",
+          "filePath": "../public/plasmic/journal/images/ellipse3.png"
         }
       ],
       "indirect": false,
@@ -28238,6 +28827,174 @@
           "name": "Fetcher",
           "displayName": "plasmic-data-source-fetcher",
           "componentImportPath": "@plasmicapp/react-web/lib/data-sources"
+        },
+        {
+          "id": "T7mubc8s1FbE",
+          "name": "DatePicker",
+          "displayName": "DatePicker",
+          "componentImportPath": "@/fragment/components/date-picker"
+        },
+        {
+          "id": "tDe6WoQocoyj",
+          "name": "TimePicker",
+          "displayName": "TimePicker",
+          "componentImportPath": "@/fragment/components/time-picker"
+        },
+        {
+          "id": "0nHxglFe3Id0",
+          "name": "Popover",
+          "displayName": "Popover",
+          "componentImportPath": "@/fragment/components/popover"
+        },
+        {
+          "id": "BVCjGpr0Q5jh",
+          "name": "Select",
+          "displayName": "Select",
+          "componentImportPath": "@/fragment/components/select"
+        },
+        {
+          "id": "FilZifZXN6Ha",
+          "name": "Input",
+          "displayName": "Input",
+          "componentImportPath": "@/fragment/components/input"
+        },
+        {
+          "id": "Ht5_-gzSVKrn",
+          "name": "Switch",
+          "displayName": "Switch",
+          "componentImportPath": "@/fragment/components/switch"
+        },
+        {
+          "id": "ZdMHlwiAgo12",
+          "name": "Slider",
+          "displayName": "Slider",
+          "componentImportPath": "@/fragment/components/slider"
+        },
+        {
+          "id": "xaJWadjpUjg6",
+          "name": "ApiRequest",
+          "displayName": "ApiRequest",
+          "componentImportPath": "@/fragment/components/api-request"
+        },
+        {
+          "id": "F_9dduZuNZFq",
+          "name": "Chart",
+          "displayName": "Chart",
+          "componentImportPath": "@/fragment/components/chart"
+        },
+        {
+          "id": "-xY4zg4nO33t",
+          "name": "Textarea",
+          "displayName": "Textarea",
+          "componentImportPath": "@/fragment/components/textarea"
+        },
+        {
+          "id": "AgSw_W0Hc_Ms",
+          "name": "Fragment",
+          "displayName": "Fragment",
+          "componentImportPath": "@/fragment/fragment"
+        },
+        {
+          "id": "QGKrmXgzMrut",
+          "name": "GrowthBook",
+          "displayName": "GrowthBook",
+          "componentImportPath": "@/fragment/growthbook"
+        },
+        {
+          "id": "s1QcI1JLu5HY",
+          "name": "Splunk",
+          "displayName": "Splunk",
+          "componentImportPath": "@/fragment/splunk"
+        }
+      ],
+      "customFunctions": []
+    },
+    {
+      "projectId": "5dGW8Awro3qq8Hh5MveXLP",
+      "projectApiToken": "wVHvHSTRyoO1MQddr5ypmW8AfwiMMy7h0Iaj4Q2YmYLLEo2A4L6pLn8Fydm8wQkTAJV9uAD5bJPo8bmGg",
+      "projectName": "lottie-react",
+      "version": ">0.0.0",
+      "cssFilePath": "plasmic/lottie_react/plasmic.module.css",
+      "components": [],
+      "icons": [],
+      "images": [],
+      "indirect": true,
+      "globalContextsFilePath": "",
+      "splitsProviderFilePath": "",
+      "styleTokensProviderFilePath": "plasmic/lottie_react/PlasmicStyleTokensProvider.tsx",
+      "projectModuleFilePath": "plasmic/lottie_react/plasmic.tsx",
+      "codeComponents": [
+        {
+          "id": "BPNsJ2qis6",
+          "name": "LottieWrapper",
+          "displayName": "hostless-lottie-react",
+          "componentImportPath": "@plasmicpkgs/lottie-react"
+        },
+        {
+          "id": "vbTFHH9P-cuM",
+          "name": "AsyncLottieWrapper",
+          "displayName": "hostless-lottie-async-react",
+          "componentImportPath": "@plasmicpkgs/lottie-react"
+        }
+      ],
+      "customFunctions": []
+    },
+    {
+      "projectId": "caTPwKxj5ZrD9LQ7DMdK4Z",
+      "projectApiToken": "vXGGQpdi9fhcncabBdg8DcMRUbkz0iRW6HS1jzQufQR6QH0MasPwr9SX7ap4SsK3xXwwXmzZtglWGe0Rm2nw",
+      "projectName": "plasmic-basic-components",
+      "version": ">0.0.0",
+      "cssFilePath": "plasmic/plasmic_basic_components/plasmic.module.css",
+      "components": [],
+      "icons": [],
+      "images": [],
+      "indirect": true,
+      "globalContextsFilePath": "",
+      "splitsProviderFilePath": "",
+      "styleTokensProviderFilePath": "plasmic/plasmic_basic_components/PlasmicStyleTokensProvider.tsx",
+      "projectModuleFilePath": "plasmic/plasmic_basic_components/plasmic.tsx",
+      "codeComponents": [
+        {
+          "id": "CMDBvOhaI4s",
+          "name": "Iframe",
+          "displayName": "hostless-iframe",
+          "componentImportPath": "@plasmicpkgs/plasmic-basic-components"
+        },
+        {
+          "id": "RhitNJW5Zu-",
+          "name": "Video",
+          "displayName": "hostless-html-video",
+          "componentImportPath": "@plasmicpkgs/plasmic-basic-components"
+        },
+        {
+          "id": "PKldDYkH42",
+          "name": "Embed",
+          "displayName": "hostless-embed",
+          "componentImportPath": "@plasmicpkgs/plasmic-basic-components"
+        },
+        {
+          "id": "D4RbnlpRXg3",
+          "name": "DataProvider",
+          "displayName": "hostless-data-provider",
+          "componentImportPath": "@plasmicpkgs/plasmic-basic-components"
+        },
+        {
+          "id": "zlBHsvkFlN",
+          "name": "ConditionGuard",
+          "displayName": "hostless-condition-guard",
+          "componentImportPath": "@plasmicpkgs/plasmic-basic-components"
+        },
+        {
+          "id": "K-mWGqrHefEp",
+          "name": "SideEffect",
+          "displayName": "hostless-side-effect",
+          "componentImportPath": "@plasmicpkgs/plasmic-basic-components"
+        },
+        {
+          "id": "SpkzmXJqg27p",
+          "name": "Timer",
+          "displayName": "hostless-timer",
+          "componentImportPath": "@plasmicpkgs/plasmic-basic-components"
         }
       ],
       "customFunctions": []
@@ -28278,9 +29035,10 @@
     ]
   },
   "wrapPagesWithGlobalContexts": true,
+  "preserveJsImportExtensions": false,
   "nextjsConfig": {
     "pagesDir": "../src/pages"
   },
-  "cliVersion": "0.1.343",
-  "$schema": "https://unpkg.com/@plasmicapp/cli@0.1.343/dist/plasmic.schema.json"
+  "cliVersion": "0.1.348",
+  "$schema": "https://unpkg.com/@plasmicapp/cli@0.1.348/dist/plasmic.schema.json"
 }

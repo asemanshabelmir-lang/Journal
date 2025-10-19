@@ -177,10 +177,10 @@ function PlasmicMenuIcon__RenderFunc(props: {
         hasVariant($state, "icons", "history")
           ? Icon12Icon
           : hasVariant($state, "icons", "chart")
-          ? Icon11Icon
-          : hasVariant($state, "icons", "target")
-          ? Icon10Icon
-          : StickynoteIcon
+            ? Icon11Icon
+            : hasVariant($state, "icons", "target")
+              ? Icon10Icon
+              : StickynoteIcon
       }
       className={classNames(
         projectcss.all,
@@ -223,7 +223,9 @@ type NodeComponentProps<T extends NodeNameType> =
     variants?: PlasmicMenuIcon__VariantsArgs;
     args?: PlasmicMenuIcon__ArgsType;
     overrides?: NodeOverridesType<T>;
-  } & Omit<PlasmicMenuIcon__VariantsArgs, ReservedPropsType> & // Specify variants directly as props
+  } &
+    // Specify variants directly as props
+    Omit<PlasmicMenuIcon__VariantsArgs, ReservedPropsType> &
     // Specify args directly as props
     Omit<PlasmicMenuIcon__ArgsType, ReservedPropsType> &
     // Specify overrides for each element directly as props

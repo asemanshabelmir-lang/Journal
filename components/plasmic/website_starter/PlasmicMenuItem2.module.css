@@ -18,7 +18,7 @@
   padding: 12px;
 }
 .frame2select {
-  background: var(--token-GG3gY5sUfCvN);
+  background: var(--token-Z-AZeFEy-irj);
 }
 .vuesaxLinearStickynote {
   width: 20px;
@@ -49,6 +49,7 @@
   line-height: 100%;
   color: rgba(117, 117, 117, 1);
   position: relative;
+  align-self: auto;
 }
 .textselect {
   color: var(--token-sl77JObdzcaz);

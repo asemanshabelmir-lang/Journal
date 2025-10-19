@@ -1,0 +1,211 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  justify-content: flex-start;
+  align-items: flex-start;
+  row-gap: var(--token-J7f4ontnElZl);
+  position: relative;
+  min-width: 0;
+  padding: 0px;
+}
+.text__oV5C1 {
+  display: block;
+  font-size: var(--token-UXPBeNJ4rrVx);
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 500;
+  letter-spacing: 0em;
+  line-height: 100%;
+  color: rgba(0, 0, 0, 1);
+  padding-top: var(--token-J7f4ontnElZl);
+}
+.svg___7IyQs {
+  object-fit: cover;
+  max-width: 100%;
+  color: #f4f4f4;
+  transform: scale(1.0000000000000038, 1.0000000000000038)
+    rotate(0.0000049783130603797145deg);
+  width: 100%;
+  height: 0px;
+  display: block;
+  transform-origin: top left;
+  position: relative;
+  left: auto;
+  top: auto;
+  min-width: 0;
+  flex-shrink: 0;
+  border-bottom: 2px solid var(--token-mYIO13KCEslR);
+}
+.freeBox {
+  display: grid;
+  position: relative;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  grid-row-gap: var(--token-J7f4ontnElZl);
+  grid-column-gap: var(--token-J7f4ontnElZl);
+  min-width: 0;
+  padding: 0px;
+}
+.frame25 {
+  background: rgba(247, 247, 247, 1);
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: space-between;
+  position: relative;
+  left: auto;
+  top: auto;
+  border-radius: 12px;
+  padding: var(--token-J7f4ontnElZl);
+}
+.frame26 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  row-gap: 12px;
+  align-items: flex-start;
+  justify-content: center;
+}
+.text___2KeYs {
+  display: block;
+  font-size: 24px;
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 500;
+  letter-spacing: 0em;
+  line-height: 100%;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+}
+.text__tTarh {
+  display: block;
+  font-size: 12px;
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 400;
+  letter-spacing: 0em;
+  line-height: 20px;
+  color: rgba(117, 117, 117, 1);
+  position: relative;
+  width: auto;
+}
+.frame30 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 4px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.text__fRkWn {
+  display: block;
+  font-size: 12px;
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 400;
+  letter-spacing: 0em;
+  line-height: 24px;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+}
+.vuesaxLinearArrowRight5 {
+  width: 16px;
+  height: 16px;
+  display: block;
+  position: relative;
+  flex-shrink: 0;
+}
+.vuesaxLinearArrowRight6 {
+  width: 16px;
+  height: 16px;
+  display: block;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+}
+.svg__gYuoU {
+  object-fit: cover;
+  max-width: 100%;
+  color: #315bd8;
+  width: 16px;
+  height: 16px;
+  display: block;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+}
+.vuesaxLinearTrash5 {
+  background: rgba(255, 255, 255, 1);
+  width: auto;
+  height: auto;
+  display: flex;
+  position: absolute;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  left: auto;
+  top: var(--token-J7f4ontnElZl);
+  right: var(--token-J7f4ontnElZl);
+  border-radius: 100px;
+  padding: 4px;
+}
+.vuesaxLinearTrash6 {
+  width: 16px;
+  height: 16px;
+  display: block;
+  position: relative;
+  flex-shrink: 0;
+}
+.svg__zLdOz {
+  object-fit: cover;
+  max-width: 100%;
+  color: #757575;
+  width: 16px;
+  height: 16px;
+  display: block;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+}
+.vuesaxLinearEdit {
+  background: rgba(255, 255, 255, 1);
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  column-gap: 10px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: auto;
+  top: var(--token-J7f4ontnElZl);
+  right: 3.5rem;
+  border-radius: 100px;
+  padding: 4px;
+}
+.vuesaxLinearEdit2 {
+  width: 16px;
+  height: 16px;
+  display: block;
+  position: relative;
+  flex-shrink: 0;
+}
+.svg__p8063 {
+  object-fit: cover;
+  max-width: 100%;
+  color: #757575;
+  width: 16px;
+  height: 16px;
+  display: block;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+}

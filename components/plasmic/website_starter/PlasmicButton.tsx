@@ -69,6 +69,7 @@ import projectcss from "./plasmic.module.css"; // plasmic-import: 52K7GWKZcCo6aF
 import sty from "./PlasmicButton.module.css"; // plasmic-import: jragvOjqZzQF/css
 
 import CircleIcon from "./icons/PlasmicIcon__Circle"; // plasmic-import: Zo9hZzbNdrN0/icon
+import Icon5Icon from "../journal/icons/PlasmicIcon__Icon5"; // plasmic-import: uiKtweEpl2hX/icon
 import ChevronDownIcon from "./icons/PlasmicIcon__ChevronDown"; // plasmic-import: p57GlgDIZ2JX/icon
 
 createPlasmicElementProxy;
@@ -87,6 +88,7 @@ export type PlasmicButton__VariantMembers = {
   iconEnd: "iconEnd";
   roundedFull: "roundedFull";
   flatSide: "top" | "right" | "bottom" | "left";
+  loading: "loading";
 };
 export type PlasmicButton__VariantsArgs = {
   color?: SingleChoiceArg<
@@ -98,6 +100,7 @@ export type PlasmicButton__VariantsArgs = {
   iconEnd?: SingleBooleanChoiceArg<"iconEnd">;
   roundedFull?: SingleBooleanChoiceArg<"roundedFull">;
   flatSide?: MultiChoiceArg<"top" | "right" | "bottom" | "left">;
+  loading?: SingleBooleanChoiceArg<"loading">;
 };
 type VariantPropType = keyof PlasmicButton__VariantsArgs;
 export const PlasmicButton__VariantProps = new Array<VariantPropType>(
@@ -107,7 +110,8 @@ export const PlasmicButton__VariantProps = new Array<VariantPropType>(
   "iconStart",
   "iconEnd",
   "roundedFull",
-  "flatSide"
+  "flatSide",
+  "loading"
 );
 
 export type PlasmicButton__ArgsType = {
@@ -119,6 +123,7 @@ export type PlasmicButton__ArgsType = {
   linkTo?: string;
   openLinkInNewTab?: boolean;
   text?: string;
+  onLoadingChange?: (val: any) => void;
   start?: React.ReactNode;
   end?: React.ReactNode;
 };
@@ -132,6 +137,7 @@ export const PlasmicButton__ArgProps = new Array<ArgPropType>(
   "linkTo",
   "openLinkInNewTab",
   "text",
+  "onLoadingChange",
   "start",
   "end"
 );
@@ -142,6 +148,7 @@ export type PlasmicButton__OverridesType = {
   border?: Flex__<"div">;
   interactionEffect?: Flex__<"div">;
   text?: Flex__<"div">;
+  svg?: Flex__<"svg">;
 };
 
 export interface DefaultButtonProps {
@@ -153,6 +160,7 @@ export interface DefaultButtonProps {
   linkTo?: string;
   openLinkInNewTab?: boolean;
   text?: string;
+  onLoadingChange?: (val: any) => void;
   start?: React.ReactNode;
   end?: React.ReactNode;
   color?: SingleChoiceArg<
@@ -164,6 +172,7 @@ export interface DefaultButtonProps {
   iconEnd?: SingleBooleanChoiceArg<"iconEnd">;
   roundedFull?: SingleBooleanChoiceArg<"roundedFull">;
   flatSide?: MultiChoiceArg<"top" | "right" | "bottom" | "left">;
+  loading?: SingleBooleanChoiceArg<"loading">;
   className?: string;
 }
 
@@ -253,6 +262,14 @@ function PlasmicButton__RenderFunc(props: {
         type: "private",
         variableType: "variant",
         initFunc: ({ $props, $state, $queries, $ctx }) => $props.flatSide
+      },
+      {
+        path: "loading",
+        type: "writable",
+        variableType: "variant",
+
+        valueProp: "loading",
+        onChangeProp: "onLoadingChange"
       }
     ],
     [$props, $ctx, $refs]
@@ -339,6 +356,7 @@ function PlasmicButton__RenderFunc(props: {
           [sty.rootflatSide_top]: hasVariant($state, "flatSide", "top"),
           [sty.rooticonEnd]: hasVariant($state, "iconEnd", "iconEnd"),
           [sty.rooticonStart]: hasVariant($state, "iconStart", "iconStart"),
+          [sty.rootloading]: hasVariant($state, "loading", "loading"),
           [sty.rootroundedFull]: hasVariant(
             $state,
             "roundedFull",
@@ -401,10 +419,10 @@ function PlasmicButton__RenderFunc(props: {
         hasVariant($state, "type", "bordered") && $ccVariants["pressed"]
           ? true
           : hasVariant($state, "type", "bordered") && $ccVariants["hovered"]
-          ? true
-          : hasVariant($state, "type", "soft")
-          ? true
-          : false
+            ? true
+            : hasVariant($state, "type", "soft")
+              ? true
+              : false
       ) ? (
         <div
           data-plasmic-name={"softBackground"}
@@ -434,6 +452,11 @@ function PlasmicButton__RenderFunc(props: {
               $state,
               "color",
               "warning"
+            ),
+            [sty.softBackgroundloading]: hasVariant(
+              $state,
+              "loading",
+              "loading"
             ),
             [sty.softBackgroundroundedFull]: hasVariant(
               $state,
@@ -475,6 +498,7 @@ function PlasmicButton__RenderFunc(props: {
             [sty.borderflatSide_left]: hasVariant($state, "flatSide", "left"),
             [sty.borderflatSide_right]: hasVariant($state, "flatSide", "right"),
             [sty.borderflatSide_top]: hasVariant($state, "flatSide", "top"),
+            [sty.borderloading]: hasVariant($state, "loading", "loading"),
             [sty.borderroundedFull]: hasVariant(
               $state,
               "roundedFull",
@@ -517,6 +541,11 @@ function PlasmicButton__RenderFunc(props: {
             $state,
             "color",
             "warning"
+          ),
+          [sty.interactionEffectloading]: hasVariant(
+            $state,
+            "loading",
+            "loading"
           ),
           [sty.interactionEffectroundedFull]: hasVariant(
             $state,
@@ -757,6 +786,7 @@ function PlasmicButton__RenderFunc(props: {
             sty.text,
             {
               [sty.textcolor_line]: hasVariant($state, "color", "line"),
+              [sty.textloading]: hasVariant($state, "loading", "loading"),
               [sty.textroundedFull]: hasVariant(
                 $state,
                 "roundedFull",
@@ -764,7 +794,12 @@ function PlasmicButton__RenderFunc(props: {
               ),
               [sty.textroundedFull_color_line]:
                 hasVariant($state, "color", "line") &&
-                hasVariant($state, "roundedFull", "roundedFull")
+                hasVariant($state, "roundedFull", "roundedFull"),
+              [sty.textsize_extraLarge]: hasVariant(
+                $state,
+                "size",
+                "extraLarge"
+              )
             }
           )}
           style={
@@ -804,6 +839,15 @@ function PlasmicButton__RenderFunc(props: {
             })()}
           </React.Fragment>
         </div>
+        <Icon5Icon
+          data-plasmic-name={"svg"}
+          data-plasmic-override={overrides.svg}
+          className={classNames(projectcss.all, sty.svg, {
+            [sty.svgloading]: hasVariant($state, "loading", "loading")
+          })}
+          role={"img"}
+        />
+
         <div
           className={classNames(projectcss.all, sty.freeBox___96Vn8, {
             [sty.freeBoxiconEnd___96Vn8Lccd]: hasVariant(
@@ -948,6 +992,11 @@ function PlasmicButton__RenderFunc(props: {
               [sty.freeBoxcolor_success_type_bordered__bAkMhVIz8TXcXqs]:
                 hasVariant($state, "color", "success") &&
                 hasVariant($state, "type", "bordered"),
+              [sty.freeBoxloading__bAkMhKHiV3]: hasVariant(
+                $state,
+                "loading",
+                "loading"
+              ),
               [sty.freeBoxroundedFull__bAkMhLt31G]: hasVariant(
                 $state,
                 "roundedFull",
@@ -1011,29 +1060,29 @@ function PlasmicButton__RenderFunc(props: {
                     }
                   })()
                 : hasVariant($state, "color", "line")
-                ? (() => {
-                    try {
-                      return {
-                        border: "2px solid transparent",
-                        borderRadius: "8px",
-                        background:
-                          "linear-gradient(243deg, #A0B4ED, #315BD8) border-box",
-                        WebkitMask:
-                          "linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0)",
-                        WebkitMaskComposite: "destination-out",
-                        maskComposite: "exclude"
-                      };
-                    } catch (e) {
-                      if (
-                        e instanceof TypeError ||
-                        e?.plasmicType === "PlasmicUndefinedDataError"
-                      ) {
-                        return undefined;
+                  ? (() => {
+                      try {
+                        return {
+                          border: "2px solid transparent",
+                          borderRadius: "8px",
+                          background:
+                            "linear-gradient(243deg, #A0B4ED, #315BD8) border-box",
+                          WebkitMask:
+                            "linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0)",
+                          WebkitMaskComposite: "destination-out",
+                          maskComposite: "exclude"
+                        };
+                      } catch (e) {
+                        if (
+                          e instanceof TypeError ||
+                          e?.plasmicType === "PlasmicUndefinedDataError"
+                        ) {
+                          return undefined;
+                        }
+                        throw e;
                       }
-                      throw e;
-                    }
-                  })()
-                : undefined
+                    })()
+                  : undefined
             }
           />
         ) : null}
@@ -1043,11 +1092,19 @@ function PlasmicButton__RenderFunc(props: {
 }
 
 const PlasmicDescendants = {
-  root: ["root", "softBackground", "border", "interactionEffect", "text"],
+  root: [
+    "root",
+    "softBackground",
+    "border",
+    "interactionEffect",
+    "text",
+    "svg"
+  ],
   softBackground: ["softBackground"],
   border: ["border"],
   interactionEffect: ["interactionEffect"],
-  text: ["text"]
+  text: ["text"],
+  svg: ["svg"]
 } as const;
 type NodeNameType = keyof typeof PlasmicDescendants;
 type DescendantsType<T extends NodeNameType> =
@@ -1058,6 +1115,7 @@ type NodeDefaultElementType = {
   border: "div";
   interactionEffect: "div";
   text: "div";
+  svg: "svg";
 };
 
 type ReservedPropsType = "variants" | "args" | "overrides";
@@ -1071,7 +1129,9 @@ type NodeComponentProps<T extends NodeNameType> =
     variants?: PlasmicButton__VariantsArgs;
     args?: PlasmicButton__ArgsType;
     overrides?: NodeOverridesType<T>;
-  } & Omit<PlasmicButton__VariantsArgs, ReservedPropsType> & // Specify variants directly as props
+  } &
+    // Specify variants directly as props
+    Omit<PlasmicButton__VariantsArgs, ReservedPropsType> &
     // Specify args directly as props
     Omit<PlasmicButton__ArgsType, ReservedPropsType> &
     // Specify overrides for each element directly as props
@@ -1124,6 +1184,7 @@ export const PlasmicButton = Object.assign(
     border: makeNodeComponent("border"),
     interactionEffect: makeNodeComponent("interactionEffect"),
     text: makeNodeComponent("text"),
+    svg: makeNodeComponent("svg"),
 
     // Metadata about props expected for PlasmicButton
     internalVariantProps: PlasmicButton__VariantProps,

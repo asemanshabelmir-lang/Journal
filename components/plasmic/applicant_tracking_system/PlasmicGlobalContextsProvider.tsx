@@ -103,15 +103,15 @@ export default function GlobalContextsProvider(
         antdConfigProviderProps && "themeStyles" in antdConfigProviderProps
           ? antdConfigProviderProps.themeStyles!
           : true
-          ? {
-              fontFamily: "Inter",
-              fontSize: "var(--antd-fontSizeSM)",
-              fontWeight: "400",
-              lineHeight: "1.5",
-              color: "var(--antd-colorText)",
-              letterSpacing: "normal"
-            }
-          : undefined
+            ? {
+                fontFamily: "Inter",
+                fontSize: "var(--antd-fontSizeSM)",
+                fontWeight: "400",
+                lineHeight: "1.5",
+                color: "var(--antd-colorText)",
+                letterSpacing: "normal"
+              }
+            : undefined
       }
       wireframe={
         antdConfigProviderProps && "wireframe" in antdConfigProviderProps

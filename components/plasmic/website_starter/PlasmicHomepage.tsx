@@ -92,10 +92,12 @@ export type PlasmicHomepage__OverridesType = {
   figmaPaste?: Flex__<"div">;
   logo?: Flex__<"div">;
   header?: Flex__<typeof Header>;
+  button?: Flex__<typeof Button>;
   figmaPaste2?: Flex__<"div">;
   title?: Flex__<"div">;
   frame122?: Flex__<"div">;
   loremIpsumDolorSitAmetConsecteturAdipiscingElitSedDoEiusmodTemporIncididuntUtLaboreEtDoloreMagnaAliquaUtEnimAdMinimVeniamQuisNostrudExercitationUllamcoLaborisNisiUtAliquipExEaCommodoConsequatDuisAuteIrureDolorInReprehenderitInVoluptateVelitEsseCillumDoloreEuFugiatNullaPariaturExcepteurSintOccaecatCupidatatNonProidentSuntInCulpaQuiOfficiaDeseruntMollitAnimIdEstLaborum?: Flex__<"div">;
+  button2?: Flex__<typeof Button>;
   frame123?: Flex__<"div">;
   device?: Flex__<"div">;
   figmaPaste3?: Flex__<"div">;
@@ -189,6 +191,18 @@ function PlasmicHomepage__RenderFunc(props: {
       },
       {
         path: "modal.open",
+        type: "private",
+        variableType: "boolean",
+        initFunc: ({ $props, $state, $queries, $ctx }) => undefined
+      },
+      {
+        path: "button.loading",
+        type: "private",
+        variableType: "boolean",
+        initFunc: ({ $props, $state, $queries, $ctx }) => undefined
+      },
+      {
+        path: "button2.loading",
         type: "private",
         variableType: "boolean",
         initFunc: ({ $props, $state, $queries, $ctx }) => undefined
@@ -295,8 +309,25 @@ function PlasmicHomepage__RenderFunc(props: {
             />
 
             <Button
-              className={classNames("__wab_instance", sty.button__xrenc)}
+              data-plasmic-name={"button"}
+              data-plasmic-override={overrides.button}
+              className={classNames("__wab_instance", sty.button)}
               color={"line"}
+              loading={generateStateValueProp($state, ["button", "loading"])}
+              onLoadingChange={async (...eventArgs: any) => {
+                generateStateOnChangeProp($state, ["button", "loading"]).apply(
+                  null,
+                  eventArgs
+                );
+
+                if (
+                  eventArgs.length > 1 &&
+                  eventArgs[1] &&
+                  eventArgs[1]._plasmic_state_init_
+                ) {
+                  return;
+                }
+              }}
               roundedFull={true}
               size={"extraLarge"}
               text={
@@ -398,7 +429,9 @@ function PlasmicHomepage__RenderFunc(props: {
                   }
                 </div>
                 <Button
-                  className={classNames("__wab_instance", sty.button__d6CNy)}
+                  data-plasmic-name={"button2"}
+                  data-plasmic-override={overrides.button2}
+                  className={classNames("__wab_instance", sty.button2)}
                   end={
                     <Icon13Icon
                       className={classNames(projectcss.all, sty.svg__u0Wnh)}
@@ -406,6 +439,24 @@ function PlasmicHomepage__RenderFunc(props: {
                     />
                   }
                   iconEnd={true}
+                  loading={generateStateValueProp($state, [
+                    "button2",
+                    "loading"
+                  ])}
+                  onLoadingChange={async (...eventArgs: any) => {
+                    generateStateOnChangeProp($state, [
+                      "button2",
+                      "loading"
+                    ]).apply(null, eventArgs);
+
+                    if (
+                      eventArgs.length > 1 &&
+                      eventArgs[1] &&
+                      eventArgs[1]._plasmic_state_init_
+                    ) {
+                      return;
+                    }
+                  }}
                   roundedFull={true}
                   size={"extraLarge"}
                   text={
@@ -1020,10 +1071,12 @@ const PlasmicDescendants = {
     "figmaPaste",
     "logo",
     "header",
+    "button",
     "figmaPaste2",
     "title",
     "frame122",
     "loremIpsumDolorSitAmetConsecteturAdipiscingElitSedDoEiusmodTemporIncididuntUtLaboreEtDoloreMagnaAliquaUtEnimAdMinimVeniamQuisNostrudExercitationUllamcoLaborisNisiUtAliquipExEaCommodoConsequatDuisAuteIrureDolorInReprehenderitInVoluptateVelitEsseCillumDoloreEuFugiatNullaPariaturExcepteurSintOccaecatCupidatatNonProidentSuntInCulpaQuiOfficiaDeseruntMollitAnimIdEstLaborum",
+    "button2",
     "frame123",
     "device",
     "figmaPaste3",
@@ -1065,19 +1118,22 @@ const PlasmicDescendants = {
     "googleGLogo1",
     "rectangle111"
   ],
-  figmaPaste: ["figmaPaste", "logo", "header"],
+  figmaPaste: ["figmaPaste", "logo", "header", "button"],
   logo: ["logo"],
   header: ["header"],
+  button: ["button"],
   figmaPaste2: ["figmaPaste2", "title"],
   title: ["title"],
   frame122: [
     "frame122",
-    "loremIpsumDolorSitAmetConsecteturAdipiscingElitSedDoEiusmodTemporIncididuntUtLaboreEtDoloreMagnaAliquaUtEnimAdMinimVeniamQuisNostrudExercitationUllamcoLaborisNisiUtAliquipExEaCommodoConsequatDuisAuteIrureDolorInReprehenderitInVoluptateVelitEsseCillumDoloreEuFugiatNullaPariaturExcepteurSintOccaecatCupidatatNonProidentSuntInCulpaQuiOfficiaDeseruntMollitAnimIdEstLaborum"
+    "loremIpsumDolorSitAmetConsecteturAdipiscingElitSedDoEiusmodTemporIncididuntUtLaboreEtDoloreMagnaAliquaUtEnimAdMinimVeniamQuisNostrudExercitationUllamcoLaborisNisiUtAliquipExEaCommodoConsequatDuisAuteIrureDolorInReprehenderitInVoluptateVelitEsseCillumDoloreEuFugiatNullaPariaturExcepteurSintOccaecatCupidatatNonProidentSuntInCulpaQuiOfficiaDeseruntMollitAnimIdEstLaborum",
+    "button2"
   ],
   loremIpsumDolorSitAmetConsecteturAdipiscingElitSedDoEiusmodTemporIncididuntUtLaboreEtDoloreMagnaAliquaUtEnimAdMinimVeniamQuisNostrudExercitationUllamcoLaborisNisiUtAliquipExEaCommodoConsequatDuisAuteIrureDolorInReprehenderitInVoluptateVelitEsseCillumDoloreEuFugiatNullaPariaturExcepteurSintOccaecatCupidatatNonProidentSuntInCulpaQuiOfficiaDeseruntMollitAnimIdEstLaborum:
     [
       "loremIpsumDolorSitAmetConsecteturAdipiscingElitSedDoEiusmodTemporIncididuntUtLaboreEtDoloreMagnaAliquaUtEnimAdMinimVeniamQuisNostrudExercitationUllamcoLaborisNisiUtAliquipExEaCommodoConsequatDuisAuteIrureDolorInReprehenderitInVoluptateVelitEsseCillumDoloreEuFugiatNullaPariaturExcepteurSintOccaecatCupidatatNonProidentSuntInCulpaQuiOfficiaDeseruntMollitAnimIdEstLaborum"
     ],
+  button2: ["button2"],
   frame123: ["frame123", "device"],
   device: ["device"],
   figmaPaste3: ["figmaPaste3", "rectangle5", "group3", "group5"],
@@ -1244,10 +1300,12 @@ type NodeDefaultElementType = {
   figmaPaste: "div";
   logo: "div";
   header: typeof Header;
+  button: typeof Button;
   figmaPaste2: "div";
   title: "div";
   frame122: "div";
   loremIpsumDolorSitAmetConsecteturAdipiscingElitSedDoEiusmodTemporIncididuntUtLaboreEtDoloreMagnaAliquaUtEnimAdMinimVeniamQuisNostrudExercitationUllamcoLaborisNisiUtAliquipExEaCommodoConsequatDuisAuteIrureDolorInReprehenderitInVoluptateVelitEsseCillumDoloreEuFugiatNullaPariaturExcepteurSintOccaecatCupidatatNonProidentSuntInCulpaQuiOfficiaDeseruntMollitAnimIdEstLaborum: "div";
+  button2: typeof Button;
   frame123: "div";
   device: "div";
   figmaPaste3: "div";
@@ -1301,7 +1359,9 @@ type NodeComponentProps<T extends NodeNameType> =
     variants?: PlasmicHomepage__VariantsArgs;
     args?: PlasmicHomepage__ArgsType;
     overrides?: NodeOverridesType<T>;
-  } & Omit<PlasmicHomepage__VariantsArgs, ReservedPropsType> & // Specify variants directly as props
+  } &
+    // Specify variants directly as props
+    Omit<PlasmicHomepage__VariantsArgs, ReservedPropsType> &
     // Specify args directly as props
     Omit<PlasmicHomepage__ArgsType, ReservedPropsType> &
     // Specify overrides for each element directly as props
@@ -1353,6 +1413,7 @@ export const PlasmicHomepage = Object.assign(
     figmaPaste: makeNodeComponent("figmaPaste"),
     logo: makeNodeComponent("logo"),
     header: makeNodeComponent("header"),
+    button: makeNodeComponent("button"),
     figmaPaste2: makeNodeComponent("figmaPaste2"),
     title: makeNodeComponent("title"),
     frame122: makeNodeComponent("frame122"),
@@ -1360,6 +1421,7 @@ export const PlasmicHomepage = Object.assign(
       makeNodeComponent(
         "loremIpsumDolorSitAmetConsecteturAdipiscingElitSedDoEiusmodTemporIncididuntUtLaboreEtDoloreMagnaAliquaUtEnimAdMinimVeniamQuisNostrudExercitationUllamcoLaborisNisiUtAliquipExEaCommodoConsequatDuisAuteIrureDolorInReprehenderitInVoluptateVelitEsseCillumDoloreEuFugiatNullaPariaturExcepteurSintOccaecatCupidatatNonProidentSuntInCulpaQuiOfficiaDeseruntMollitAnimIdEstLaborum"
       ),
+    button2: makeNodeComponent("button2"),
     frame123: makeNodeComponent("frame123"),
     device: makeNodeComponent("device"),
     figmaPaste3: makeNodeComponent("figmaPaste3"),

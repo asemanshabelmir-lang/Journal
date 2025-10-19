@@ -1,0 +1,30 @@
+.root {
+  display: inline-flex;
+  flex-direction: column;
+  position: relative;
+  width: auto;
+  height: auto;
+  justify-content: center;
+  align-items: center;
+  justify-self: flex-start;
+  background: var(--token-mYIO13KCEslR);
+  border-radius: var(--token-GBMzDjeZi1MI);
+  padding: var(--token-afx07ROvjAst) var(--token-Eoj-MvL7r2tr);
+}
+.rootselect {
+  background: var(--token-pRs3-4jrQ4XQ);
+}
+.freeBox {
+  position: relative;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  display: flex;
+  flex-direction: row;
+}
+.slotTargetChildren {
+  font-size: var(--token-QXDYlPPMOxLK);
+}
+.slotTargetChildrenselect {
+  color: var(--token-7pZ-uqczyyuo);
+}

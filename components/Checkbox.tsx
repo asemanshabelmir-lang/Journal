@@ -4,7 +4,7 @@ import * as React from "react";
 import {
   PlasmicCheckbox,
   DefaultCheckboxProps
-} from "./plasmic/applicant_tracking_system/PlasmicCheckbox";
+} from "./plasmic/journal/PlasmicCheckbox";
 
 // Your component props start with props for variants and slots you defined
 // in Plasmic, but you can add more here, like event handlers that you can

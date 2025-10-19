@@ -1,0 +1,33 @@
+.root:global(.__wab_instance) {
+  position: relative;
+  color: var(--token-xRZbChbdVaYW);
+  font-family: var(--token-UuLYdA5YPbBv);
+  font-size: var(--token-QXDYlPPMOxLK);
+  line-height: var(--token-zcjqTmxgOQg-);
+}
+.freeBox {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  column-gap: var(--token--sTl7eQd0o5m);
+}
+.slotTargetChildrensize_sm {
+  font-size: var(--token-1MTvviNTmNI9);
+  line-height: var(--token--Oby3C0wAO95);
+}
+.slotTargetChildrensize_lg {
+  font-size: var(--token-CPhmo_1cVh8n);
+  line-height: var(--token-pTTfqCAOaDWr);
+}
+.text {
+  position: relative;
+  display: none;
+}
+.textrequirementIndicator_optional {
+  color: var(--token-uPIgsIEiruzV);
+  display: block;
+}
+.textrequirementIndicator_required {
+  color: var(--token-SusWDKLPmgHQ);
+  display: block;
+}

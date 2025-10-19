@@ -9,6 +9,9 @@ import * as React from "react";
 import { _useGlobalVariants } from "./plasmic"; // plasmic-import: 52K7GWKZcCo6aFrZqDHdPd/projectModule
 import { AntdConfigProvider } from "@plasmicpkgs/antd5/skinny/registerConfigProvider";
 import { EmbedCss } from "@plasmicpkgs/plasmic-embed-css";
+import { Fragment } from "@/fragment/fragment"; // plasmic-import: AgSw_W0Hc_Ms/codeComponent
+import { GrowthBook } from "@/fragment/growthbook"; // plasmic-import: QGKrmXgzMrut/codeComponent
+import { Splunk } from "@/fragment/splunk"; // plasmic-import: s1QcI1JLu5HY/codeComponent
 
 export interface GlobalContextsProviderProps {
   children?: React.ReactElement;
@@ -18,12 +21,26 @@ export interface GlobalContextsProviderProps {
   embedCssProps?: Partial<
     Omit<React.ComponentProps<typeof EmbedCss>, "children">
   >;
+  fragmentProps?: Partial<
+    Omit<React.ComponentProps<typeof Fragment>, "children">
+  >;
+  growthBookProps?: Partial<
+    Omit<React.ComponentProps<typeof GrowthBook>, "children">
+  >;
+  splunkProps?: Partial<Omit<React.ComponentProps<typeof Splunk>, "children">>;
 }
 
 export default function GlobalContextsProvider(
   props: GlobalContextsProviderProps
 ) {
-  const { children, antdConfigProviderProps, embedCssProps } = props;
+  const {
+    children,
+    antdConfigProviderProps,
+    embedCssProps,
+    fragmentProps,
+    growthBookProps,
+    splunkProps
+  } = props;
 
   return (
     <AntdConfigProvider
@@ -41,27 +58,27 @@ export default function GlobalContextsProvider(
       colorError={
         antdConfigProviderProps && "colorError" in antdConfigProviderProps
           ? antdConfigProviderProps.colorError!
-          : "#ff4d4f"
+          : "#E63946"
       }
       colorInfo={
         antdConfigProviderProps && "colorInfo" in antdConfigProviderProps
           ? antdConfigProviderProps.colorInfo!
-          : "#1677ff"
+          : "#4DA3FF"
       }
       colorPrimary={
         antdConfigProviderProps && "colorPrimary" in antdConfigProviderProps
           ? antdConfigProviderProps.colorPrimary!
-          : "#474DC2"
+          : "#315BD8"
       }
       colorSuccess={
         antdConfigProviderProps && "colorSuccess" in antdConfigProviderProps
           ? antdConfigProviderProps.colorSuccess!
-          : "#52c41a"
+          : "#28A745"
       }
       colorWarning={
         antdConfigProviderProps && "colorWarning" in antdConfigProviderProps
           ? antdConfigProviderProps.colorWarning!
-          : "#faad14"
+          : "#F7B500"
       }
       controlHeight={
         antdConfigProviderProps && "controlHeight" in antdConfigProviderProps
@@ -102,15 +119,15 @@ export default function GlobalContextsProvider(
         antdConfigProviderProps && "themeStyles" in antdConfigProviderProps
           ? antdConfigProviderProps.themeStyles!
           : true
-          ? {
-              fontFamily: "Inter",
-              fontSize: "16px",
-              fontWeight: "400",
-              lineHeight: "1.5",
-              color: "#535353",
-              letterSpacing: "normal"
-            }
-          : undefined
+            ? {
+                fontFamily: "Inter",
+                fontSize: "16px",
+                fontWeight: "400",
+                lineHeight: "1.5",
+                color: "#535353",
+                letterSpacing: "normal"
+              }
+            : undefined
       }
       wireframe={
         antdConfigProviderProps && "wireframe" in antdConfigProviderProps
@@ -123,10 +140,67 @@ export default function GlobalContextsProvider(
         css={
           embedCssProps && "css" in embedCssProps
             ? embedCssProps.css!
-            : "/* \u0641\u0648\u0646\u062a \u0641\u0627\u0631\u0633\u06cc */\r\n@font-face {\r\n  font-family: 'yekan_bakh';\r\n  src: url('https://liom.storage.c2.liara.space/config/font/yekan%20bakh_normal.ttf');\r\n  font-weight: normal;\r\n  unicode-range: U+0600-06FF; /* \u0641\u0627\u0631\u0633\u06cc */\r\n}\r\n@font-face {\r\n  font-family: 'yekan_bakh';\r\n  src: url('https://liom.storage.c2.liara.space/config/font/yekan%20bakh_bold.ttf');\r\n  font-weight: bold;\r\n  unicode-range: U+0600-06FF;\r\n}\r\n@font-face {\r\n  font-family: 'yekan_bakh';\r\n  src: url('https://liom.storage.c2.liara.space/config/font/yekan%20bakh_medium.ttf');\r\n  font-weight: 500;\r\n  unicode-range: U+0600-06FF;\r\n}\r\n\r\n/* \u0641\u0648\u0646\u062a \u0627\u0646\u06af\u0644\u06cc\u0633\u06cc \u0645\u06cc\u0646\u06cc\u0645\u0627\u0644 */\r\n@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');\r\n\r\nhtml, body {\r\n  direction: rtl;\r\n  touch-action: manipulation !important;\r\n  font-family: 'yekan_bakh', 'Poppins', sans-serif !important;\r\n  font-feature-settings: 'lnum' 0, 'tnum' 0;\r\n}\r\n\r\n* {\r\n  direction: rtl;\r\n  letter-spacing: 0 !important;\r\n  word-spacing: 0 !important;\r\n  text-justify: inter-word !important;\r\n  font-family: 'yekan_bakh', 'Inter', sans-serif !important;\r\n  font-feature-settings: 'lnum' 0, 'tnum' 0;\r\n}\r\n"
+            : "/* \u0641\u0648\u0646\u062a \u0641\u0627\u0631\u0633\u06cc */\r\n@font-face {\r\n  font-family: 'yekan_bakh';\r\n  src: url('https://liom.storage.c2.liara.space/config/font/yekan%20bakh_normal.ttf');\r\n  font-weight: normal;\r\n  unicode-range: U+0600-06FF; /* \u0641\u0627\u0631\u0633\u06cc */\r\n}\r\n@font-face {\r\n  font-family: 'yekan_bakh';\r\n  src: url('https://liom.storage.c2.liara.space/config/font/yekan%20bakh_bold.ttf');\r\n  font-weight: bold;\r\n  unicode-range: U+0600-06FF;\r\n}\r\n@font-face {\r\n  font-family: 'yekan_bakh';\r\n  src: url('https://liom.storage.c2.liara.space/config/font/yekan%20bakh_medium.ttf');\r\n  font-weight: 500;\r\n  unicode-range: U+0600-06FF;\r\n}\r\n\r\n/* \u0641\u0648\u0646\u062a \u0627\u0646\u06af\u0644\u06cc\u0633\u06cc \u0645\u06cc\u0646\u06cc\u0645\u0627\u0644 */\r\n@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');\r\n\r\nhtml, body {\r\n  /* direction: rtl; */\r\n  touch-action: manipulation !important;\r\n  font-family: 'yekan_bakh', 'Poppins', sans-serif !important;\r\n  font-feature-settings: 'lnum' 0, 'tnum' 0;\r\n}\r\n\r\n* {\r\n  /* direction: rtl; */\r\n  letter-spacing: 0 !important;\r\n  word-spacing: 0 !important;\r\n  text-justify: inter-word !important;\r\n  font-family: 'yekan_bakh', 'Inter', sans-serif !important;\r\n  font-feature-settings: 'lnum' 0, 'tnum' 0;\r\n}\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n/* \u06a9\u0627\u0646\u062a\u06cc\u0646\u0631 \u0627\u0635\u0644\u06cc */\r\n.container {\r\n  position: relative;\r\n  width: 100%;\r\n  min-height: 80vh;\r\n  overflow: hidden;\r\n  direction: rtl; /* \u0631\u0627\u0633\u062a\u200c\u0686\u06cc\u0646 */\r\n}\r\n\r\n/* \u0641\u0631\u0645\u200c\u0647\u0627 */\r\n.forms-container {\r\n  position: absolute;\r\n  width: 100%;\r\n  height: 100%;\r\n  top: 0;\r\n  right: 0;\r\n}\r\n\r\n.signin-signup {\r\n  position: absolute;\r\n  top: 50%;\r\n  transform: translate(50%, -50%); /* \u0628\u0631\u0627\u06cc RTL */\r\n  right: 75%;\r\n  width: 50%;\r\n  transition: 1s 0.7s ease-in-out;\r\n  display: grid;\r\n  grid-template-columns: 1fr;\r\n  z-index: 5;\r\n}\r\n\r\nform {\r\n  display: flex;\r\n  align-items: center;\r\n  justify-content: center;\r\n  flex-direction: column;\r\n  transition: all 0.2s 0.7s;\r\n  overflow: hidden;\r\n  grid-column: 1 / 2;\r\n  grid-row: 1 / 2;\r\n}\r\n\r\nform.sign-up-form {\r\n  opacity: 0;\r\n  z-index: 1;\r\n}\r\n\r\nform.sign-in-form {\r\n  z-index: 2;\r\n}\r\n\r\n/* \u067e\u0646\u0644\u200c\u0647\u0627 */\r\n.panels-container {\r\n  position: absolute;\r\n  height: 100%;\r\n  width: 100%;\r\n  top: 0;\r\n  right: 0;\r\n  display: grid;\r\n  grid-template-columns: repeat(2, 1fr);\r\n}\r\n\r\n.container:before {\r\n  content: \"\";\r\n  position: absolute;\r\n  height: 200vh;\r\n  width: 200vh;\r\n  top: -10%;\r\n  left: 48%;\r\n  transform: translateY(-50%);\r\nbackground-image: linear-gradient(\r\n  -45deg,\r\n  var(--antd-colorPrimary) 0%,\r\n  var(--plasmic-token-blue-200) 100%\r\n);\r\n  transition: 1.8s ease-in-out;\r\n  border-radius: 50%;\r\n  z-index: 6;\r\n}\r\n\r\n.image {\r\n  width: 100%;\r\n  transition: transform 1.1s ease-in-out;\r\n  transition-delay: 0.4s;\r\n}\r\n\r\n.panel {\r\n  display: flex;\r\n  flex-direction: column;\r\n  align-items: flex-start;\r\n  justify-content: space-around;\r\n  text-align: center;\r\n  z-index: 6;\r\n}\r\n\r\n.left-panel {\r\n  pointer-events: all;\r\n  padding: 3rem 12% 2rem 17%;\r\n}\r\n\r\n.right-panel {\r\n  pointer-events: none;\r\n  padding: 3rem 17% 2rem 12%;\r\n}\r\n\r\n.panel .content {\r\n  color: #fff;\r\n  transition: transform 0.9s ease-in-out;\r\n  transition-delay: 0.6s;\r\n}\r\n\r\n.btn.transparent {\r\n  margin: 0;\r\n  background: none;\r\n  border: 0.15rem solid #fff;\r\n  width: 8rem;\r\n  height: 2.5rem;\r\n  font-weight: 600;\r\n  font-size: 0.9rem;\r\n}\r\n\r\n.right-panel .image,\r\n.right-panel .content {\r\n  transform: translateX(-50vw); /* \u0628\u0631\u0627\u06cc RTL */\r\n}\r\n\r\n/* \u0627\u0646\u06cc\u0645\u06cc\u0634\u0646 */\r\n.container.sign-up-mode:before {\r\n  transform: translate(-100%, -50%);\r\n  left: 52%;\r\n}\r\n\r\n.container.sign-up-mode .left-panel .image,\r\n.container.sign-up-mode .left-panel .content {\r\n  transform: translateX(50vw);\r\n}\r\n\r\n.container.sign-up-mode .signin-signup {\r\n  right: 25%;\r\n  transform: translate(50%, -50%);\r\n}\r\n\r\n.container.sign-up-mode form.sign-up-form {\r\n  opacity: 1;\r\n  z-index: 2;\r\n}\r\n\r\n.container.sign-up-mode form.sign-in-form {\r\n  opacity: 0;\r\n  z-index: 1;\r\n}\r\n\r\n.container.sign-up-mode .right-panel .image,\r\n.container.sign-up-mode .right-panel .content {\r\n  transform: translateX(0%);\r\n}\r\n\r\n.container.sign-up-mode .left-panel {\r\n  pointer-events: none;\r\n}\r\n\r\n.container.sign-up-mode .right-panel {\r\n  pointer-events: all;\r\n}\r\n\r\n/* \u0631\u06cc\u0633\u067e\u0627\u0646\u0633\u06cc\u0648 */\r\n@media (max-width: 54rem) {\r\n  .container {\r\n    min-height: 50rem;\r\n    height: 100vh;\r\n  }\r\n\r\n  .signin-signup {\r\n    width: 100%;\r\n    top: 95%;\r\n    transform: translate(50%, -100%);\r\n    transition: 1s 0.8s ease-in-out;\r\n    right: 50%;\r\n  }\r\n\r\n  .signin-signup,\r\n  .container.sign-up-mode .signin-signup {\r\n    right: 50%;\r\n  }\r\n\r\n  .panels-container {\r\n    grid-template-columns: 1fr;\r\n    grid-template-rows: 1fr 2fr 1fr;\r\n  }\r\n\r\n  .panel {\r\n    flex-direction: row;\r\n    justify-content: space-around;\r\n    align-items: center;\r\n    padding: 2.5rem 8%;\r\n    grid-column: 1 / 2;\r\n  }\r\n\r\n  .right-panel {\r\n    grid-row: 3 / 4;\r\n  }\r\n\r\n  .left-panel {\r\n    grid-row: 1 / 2;\r\n  }\r\n\r\n  .image {\r\n    width: 12rem;\r\n    transition: transform 0.9s ease-in-out;\r\n    transition-delay: 0.6s;\r\n  }\r\n\r\n  .panel .content {\r\n    padding-right: 15%;\r\n    transition: transform 0.9s ease-in-out;\r\n    transition-delay: 0.8s;\r\n  }\r\n\r\n  .panel h3 {\r\n    font-size: 1.2rem;\r\n  }\r\n\r\n  .panel p {\r\n    font-size: 0.7rem;\r\n    padding: 0.5rem 0;\r\n  }\r\n\r\n  .btn.transparent {\r\n    width: 7rem;\r\n    height: 2.2rem;\r\n    font-size: 0.7rem;\r\n  }\r\n\r\n  .container:before {\r\n    width: 150vh;\r\n    height: 150vh;\r\n    transform: translateX(50%);\r\n    right: 30%;\r\n    bottom: 68%;\r\n    left: initial;\r\n    top: initial;\r\n    transition: 2s ease-in-out;\r\n  }\r\n\r\n  .container.sign-up-mode:before {\r\n    transform: translate(50%, 100%);\r\n    bottom: 32%;\r\n    left: initial;\r\n  }\r\n\r\n  .container.sign-up-mode .left-panel .image,\r\n  .container.sign-up-mode .left-panel .content {\r\n    transform: translateY(-20rem);\r\n  }\r\n\r\n  .container.sign-up-mode .right-panel .image,\r\n  .container.sign-up-mode .right-panel .content {\r\n    transform: translateY(0rem);\r\n  }\r\n\r\n  .right-panel .image,\r\n  .right-panel .content {\r\n    transform: translateY(20rem);\r\n  }\r\n\r\n  .container.sign-up-mode .signin-signup {\r\n    top: 5%;\r\n    transform: translate(50%, 0);\r\n  }\r\n}\r\n\r\n@media (max-width: 36rem) {\r\n  form {\r\n    padding: 0 1.5rem;\r\n  }\r\n\r\n  .image {\r\n    display: none;\r\n  }\r\n\r\n  .panel .content {\r\n    padding: 0.5rem 1rem;\r\n  }\r\n\r\n  .container {\r\n    padding: 1.5rem;\r\n  }\r\n\r\n  .container:before {\r\n    bottom: 72%;\r\n    right: 50%;\r\n  }\r\n\r\n  .container.sign-up-mode:before {\r\n    bottom: 28%;\r\n    right: 50%;\r\n  }\r\n}\r\n"
         }
       >
-        {children}
+        <Fragment
+          {...fragmentProps}
+          apiConfig={
+            fragmentProps && "apiConfig" in fragmentProps
+              ? fragmentProps.apiConfig!
+              : undefined
+          }
+          previewApiConfig={
+            fragmentProps && "previewApiConfig" in fragmentProps
+              ? fragmentProps.previewApiConfig!
+              : undefined
+          }
+          primaryColor={
+            fragmentProps && "primaryColor" in fragmentProps
+              ? fragmentProps.primaryColor!
+              : "#000000"
+          }
+          rtl={
+            fragmentProps && "rtl" in fragmentProps
+              ? fragmentProps.rtl!
+              : undefined
+          }
+        >
+          <GrowthBook
+            {...growthBookProps}
+            apiHost={
+              growthBookProps && "apiHost" in growthBookProps
+                ? growthBookProps.apiHost!
+                : undefined
+            }
+            clientKey={
+              growthBookProps && "clientKey" in growthBookProps
+                ? growthBookProps.clientKey!
+                : undefined
+            }
+            previewAttributes={
+              growthBookProps && "previewAttributes" in growthBookProps
+                ? growthBookProps.previewAttributes!
+                : undefined
+            }
+          >
+            <Splunk
+              {...splunkProps}
+              defaultApiHost={
+                splunkProps && "defaultApiHost" in splunkProps
+                  ? splunkProps.defaultApiHost!
+                  : undefined
+              }
+              defaultApiKey={
+                splunkProps && "defaultApiKey" in splunkProps
+                  ? splunkProps.defaultApiKey!
+                  : undefined
+              }
+            >
+              {children}
+            </Splunk>
+          </GrowthBook>
+        </Fragment>
       </EmbedCss>
     </AntdConfigProvider>
   );

@@ -1,0 +1,14 @@
+.root {
+  display: flex;
+  flex-direction: row;
+  position: relative;
+  width: 100%;
+  height: auto;
+  justify-content: flex-start;
+  align-items: center;
+  column-gap: var(--token-1uNYPDGS4IX8);
+  min-width: 0;
+}
+.radio2:global(.__wab_instance) {
+  max-width: 100%;
+}

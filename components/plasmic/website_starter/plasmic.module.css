@@ -7,12 +7,12 @@
   --plasmic-token-page-bg: var(--token-sHEcQ3WVorZ2);
   --token-67ChBKeXAc6n: 1rem;
   --plasmic-token-size-16: var(--token-67ChBKeXAc6n);
-  --token-GG3gY5sUfCvN: #dbeafe;
+  --token-GG3gY5sUfCvN: #bfccf3;
   --plasmic-token-blue-100: var(--token-GG3gY5sUfCvN);
   --token-QXDYlPPMOxLK: 1rem;
   --plasmic-token-font-md: var(--token-QXDYlPPMOxLK);
-  --token-sl77JObdzcaz: #172554;
-  --plasmic-token-blue-950: var(--token-sl77JObdzcaz);
+  --token-sl77JObdzcaz: #15265b;
+  --plasmic-token-blue-900: var(--token-sl77JObdzcaz);
   --token-hQCsltbC0zRC: 4rem;
   --plasmic-token-16: var(--token-hQCsltbC0zRC);
   --token-GBMzDjeZi1MI: 2.5rem;
@@ -129,6 +129,32 @@
   );
   --token-7pZ-uqczyyuo: #ffffff;
   --plasmic-token-basic-container-background: var(--token-7pZ-uqczyyuo);
+  --token-mYIO13KCEslR: #f7f7f7;
+  --plasmic-token-gray: var(--token-mYIO13KCEslR);
+  --token-L0_lr6UMqoP1: 2rem;
+  --plasmic-token-size-32: var(--token-L0_lr6UMqoP1);
+  --token-xRZbChbdVaYW: #030712;
+  --plasmic-token-basic-text-primary: var(--token-xRZbChbdVaYW);
+  --token-uPIgsIEiruzV: #6b7280;
+  --plasmic-token-basic-text-secondary: var(--token-uPIgsIEiruzV);
+  --token-XGJlUog58Ffz: 1.25rem;
+  --plasmic-token-size-20: var(--token-XGJlUog58Ffz);
+  --token-iXbmz41qdoPR: #9ca3af;
+  --plasmic-token-basic-ring: var(--token-iXbmz41qdoPR);
+  --token-EtMFnTIPWrDN: #d1d5db;
+  --plasmic-token-basic-border: var(--token-EtMFnTIPWrDN);
+  --token-XE94xuiwZ421: #e5e7eb;
+  --plasmic-token-muted-muted-soft-hover: var(--token-XE94xuiwZ421);
+  --token-ejz5lCsSk7AM: #e5e7eb;
+  --plasmic-token-basic-input-background: var(--token-ejz5lCsSk7AM);
+  --token-raVX-2NwAucn: #0a0a0a80;
+  --plasmic-token-basic-overlay-background: var(--token-raVX-2NwAucn);
+  --token-JYotm9kZVkUl: #171717;
+  --plasmic-token-basic-container-background-dark: var(--token-JYotm9kZVkUl);
+  --token-t9fPasio94f5: #a0b4ed;
+  --plasmic-token-blue-200: var(--token-t9fPasio94f5);
+  --token-Z-AZeFEy-irj: #eaeffb;
+  --plasmic-token-blue-50: var(--token-Z-AZeFEy-irj);
 }
 
 .plasmic_tokens {
@@ -263,6 +289,13 @@
   --mixin-b7PlkDj0z86Y_white-space: pre-wrap;
   --mixin-HJ3I4dPaXYLm_white-space: pre-wrap;
   --mixin-VLl-MmUhwJdc_white-space: pre-wrap;
+}
+
+.plasmic_mixins {
+  --mixin-_z6aHoL9iZBn_box-shadow: 0px 4px 16px 0px #1d4ed814;
+  --plasmic-mixin-card_box-shadow: var(--mixin-_z6aHoL9iZBn_box-shadow);
+  --mixin-_z6aHoL9iZBn_white-space: pre-wrap;
+  --plasmic-mixin-card_white-space: var(--mixin-_z6aHoL9iZBn_white-space);
 }
 
 :where(.all) {

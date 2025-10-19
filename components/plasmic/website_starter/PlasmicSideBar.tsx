@@ -60,9 +60,9 @@ import {
 } from "@plasmicapp/react-web/lib/host";
 
 import MenuItem2 from "../../MenuItem2"; // plasmic-import: fmoPxpQpYqgz/component
-import Category from "../../Category"; // plasmic-import: 4pVr3gxDVuEL/component
-import HeaderTable from "../../HeaderTable"; // plasmic-import: vK-7aGybC8A8/component
-import ItemTable from "../../ItemTable"; // plasmic-import: ElZgbQ-jdSUQ/component
+import Button from "../../Button"; // plasmic-import: jragvOjqZzQF/component
+import Header2 from "../../Header2"; // plasmic-import: PacJ9suPR1YR/component
+import Main from "../../Main"; // plasmic-import: Bx3NprwA6uIV/component
 import { _useGlobalVariants } from "./plasmic"; // plasmic-import: 52K7GWKZcCo6aFrZqDHdPd/projectModule
 import { _useStyleTokens } from "./PlasmicStyleTokensProvider"; // plasmic-import: 52K7GWKZcCo6aFrZqDHdPd/styleTokensProvider
 
@@ -72,10 +72,9 @@ import projectcss from "./plasmic.module.css"; // plasmic-import: 52K7GWKZcCo6aF
 import sty from "./PlasmicSideBar.module.css"; // plasmic-import: U-Uxn7aboBAF/css
 
 import Line2Icon from "./icons/PlasmicIcon__Line2"; // plasmic-import: Z7x-Pgf_Ho8C/icon
+import CircleIcon from "./icons/PlasmicIcon__Circle"; // plasmic-import: Zo9hZzbNdrN0/icon
+import Icon7Icon from "../journal/icons/PlasmicIcon__Icon7"; // plasmic-import: simSrhXnAAC-/icon
 import LogoutIcon from "./icons/PlasmicIcon__Logout"; // plasmic-import: nVkh9L8By6os/icon
-import SearchNormalIcon from "./icons/PlasmicIcon__SearchNormal"; // plasmic-import: cyu4pwsbyiQT/icon
-import AddIcon from "./icons/PlasmicIcon__Add"; // plasmic-import: IReWwvKfiRgI/icon
-import ArrowDownIcon from "./icons/PlasmicIcon__ArrowDown"; // plasmic-import: 74C3eG3qZkkc/icon
 
 createPlasmicElementProxy;
 
@@ -93,37 +92,18 @@ export type PlasmicSideBar__OverridesType = {
   frame11?: Flex__<"div">;
   frame14?: Flex__<"div">;
   logo?: Flex__<"div">;
+  img?: Flex__<typeof PlasmicImg__>;
   frame12?: Flex__<"div">;
   menuItem2?: Flex__<typeof MenuItem2>;
   frame13?: Flex__<"div">;
   frame6?: Flex__<"div">;
-  frame8?: Flex__<"div">;
+  button3?: Flex__<typeof Button>;
   frame10?: Flex__<"div">;
   frame7?: Flex__<"div">;
   vuesaxLinearLogout?: Flex__<"div">;
   vuesaxLinearLogout2?: Flex__<"div">;
-  frame19?: Flex__<"div">;
-  frame20?: Flex__<"div">;
-  vuesaxLinearSearchNormal?: Flex__<"div">;
-  vuesaxLinearSearchNormal2?: Flex__<"div">;
-  frame18?: Flex__<"div">;
-  frame9?: Flex__<"div">;
-  vuesaxLinearAdd?: Flex__<"div">;
-  vuesaxLinearAdd2?: Flex__<"div">;
-  frame17?: Flex__<"div">;
-  frame16?: Flex__<"div">;
-  frame15?: Flex__<"div">;
-  vuesaxBoldArrowDown?: Flex__<"div">;
-  vuesaxBoldArrowDown2?: Flex__<"div">;
-  empty1?: Flex__<"div">;
-  frame21?: Flex__<"div">;
-  vuesaxLinearAdd3?: Flex__<"div">;
-  vuesaxLinearAdd4?: Flex__<"div">;
-  category?: Flex__<typeof Category>;
-  frame47?: Flex__<"div">;
-  headerTable?: Flex__<typeof HeaderTable>;
-  frame46?: Flex__<"div">;
-  itemTable?: Flex__<typeof ItemTable>;
+  header2?: Flex__<typeof Header2>;
+  main?: Flex__<typeof Main>;
 };
 
 export interface DefaultSideBarProps {
@@ -211,6 +191,12 @@ function PlasmicSideBar__RenderFunc(props: {
         type: "private",
         variableType: "text",
         initFunc: ({ $props, $state, $queries, $ctx }) => ""
+      },
+      {
+        path: "button3.loading",
+        type: "private",
+        variableType: "boolean",
+        initFunc: ({ $props, $state, $queries, $ctx }) => undefined
       }
     ],
     [$props, $ctx, $refs]
@@ -254,9 +240,20 @@ function PlasmicSideBar__RenderFunc(props: {
             data-plasmic-override={overrides.logo}
             className={classNames(projectcss.all, sty.logo)}
           >
+            <div
+              className={classNames(
+                projectcss.all,
+                projectcss.__wab_text,
+                sty.text__oqYiy
+              )}
+            >
+              {"Trading Map"}
+            </div>
             <PlasmicImg__
+              data-plasmic-name={"img"}
+              data-plasmic-override={overrides.img}
               alt={""}
-              className={classNames(sty.img__qae28)}
+              className={classNames(sty.img)}
               displayHeight={"26.270618438720703px"}
               displayMaxHeight={"none"}
               displayMaxWidth={"100%"}
@@ -271,16 +268,6 @@ function PlasmicSideBar__RenderFunc(props: {
                 aspectRatio: undefined
               }}
             />
-
-            <div
-              className={classNames(
-                projectcss.all,
-                projectcss.__wab_text,
-                sty.text__oqYiy
-              )}
-            >
-              {"Trading Map"}
-            </div>
           </div>
           <div className={classNames(projectcss.all, sty.freeBox___8OLty)}>
             <Line2Icon
@@ -425,21 +412,35 @@ function PlasmicSideBar__RenderFunc(props: {
             >
               {"Get 1 mounth free and unlock all Pro features"}
             </div>
-            <div
-              data-plasmic-name={"frame8"}
-              data-plasmic-override={overrides.frame8}
-              className={classNames(projectcss.all, sty.frame8)}
-            >
-              <div
-                className={classNames(
-                  projectcss.all,
-                  projectcss.__wab_text,
-                  sty.text__d2NeX
-                )}
-              >
-                {"Upgrade"}
-              </div>
-            </div>
+            <Button
+              data-plasmic-name={"button3"}
+              data-plasmic-override={overrides.button3}
+              className={classNames("__wab_instance", sty.button3)}
+              end={
+                <Icon7Icon
+                  className={classNames(projectcss.all, sty.svg__hj3Fi)}
+                  role={"img"}
+                />
+              }
+              loading={generateStateValueProp($state, ["button3", "loading"])}
+              onLoadingChange={async (...eventArgs: any) => {
+                generateStateOnChangeProp($state, ["button3", "loading"]).apply(
+                  null,
+                  eventArgs
+                );
+
+                if (
+                  eventArgs.length > 1 &&
+                  eventArgs[1] &&
+                  eventArgs[1]._plasmic_state_init_
+                ) {
+                  return;
+                }
+              }}
+              roundedFull={true}
+              size={"extraLarge"}
+              text={"Upgrade"}
+            />
           </div>
           <div
             data-plasmic-name={"frame10"}
@@ -484,247 +485,17 @@ function PlasmicSideBar__RenderFunc(props: {
         </div>
       </div>
       <div className={classNames(projectcss.all, sty.freeBox__z65Hk)}>
-        <div
-          data-plasmic-name={"frame19"}
-          data-plasmic-override={overrides.frame19}
-          className={classNames(projectcss.all, sty.frame19)}
-        >
-          <div
-            data-plasmic-name={"frame20"}
-            data-plasmic-override={overrides.frame20}
-            className={classNames(projectcss.all, sty.frame20)}
-          >
-            <div
-              data-plasmic-name={"vuesaxLinearSearchNormal"}
-              data-plasmic-override={overrides.vuesaxLinearSearchNormal}
-              className={classNames(
-                projectcss.all,
-                sty.vuesaxLinearSearchNormal
-              )}
-            >
-              <div
-                data-plasmic-name={"vuesaxLinearSearchNormal2"}
-                data-plasmic-override={overrides.vuesaxLinearSearchNormal2}
-                className={classNames(
-                  projectcss.all,
-                  sty.vuesaxLinearSearchNormal2
-                )}
-              >
-                <SearchNormalIcon
-                  className={classNames(projectcss.all, sty.svg__kYnHc)}
-                  role={"img"}
-                />
-              </div>
-            </div>
-            <div
-              className={classNames(
-                projectcss.all,
-                projectcss.__wab_text,
-                sty.text__ryNlU
-              )}
-            >
-              {"Search or type a command"}
-            </div>
-          </div>
-          <div
-            data-plasmic-name={"frame18"}
-            data-plasmic-override={overrides.frame18}
-            className={classNames(projectcss.all, sty.frame18)}
-          >
-            <div
-              data-plasmic-name={"frame9"}
-              data-plasmic-override={overrides.frame9}
-              className={classNames(projectcss.all, sty.frame9)}
-            >
-              <div
-                data-plasmic-name={"vuesaxLinearAdd"}
-                data-plasmic-override={overrides.vuesaxLinearAdd}
-                className={classNames(projectcss.all, sty.vuesaxLinearAdd)}
-              >
-                <div
-                  data-plasmic-name={"vuesaxLinearAdd2"}
-                  data-plasmic-override={overrides.vuesaxLinearAdd2}
-                  className={classNames(projectcss.all, sty.vuesaxLinearAdd2)}
-                >
-                  <AddIcon
-                    className={classNames(projectcss.all, sty.svg__m4O)}
-                    role={"img"}
-                  />
-                </div>
-              </div>
-              <div
-                className={classNames(
-                  projectcss.all,
-                  projectcss.__wab_text,
-                  sty.text__u1ScF
-                )}
-              >
-                {"Create"}
-              </div>
-            </div>
-            <div
-              data-plasmic-name={"frame17"}
-              data-plasmic-override={overrides.frame17}
-              className={classNames(projectcss.all, sty.frame17)}
-            >
-              <div
-                data-plasmic-name={"frame16"}
-                data-plasmic-override={overrides.frame16}
-                className={classNames(projectcss.all, sty.frame16)}
-              >
-                <div
-                  data-plasmic-name={"frame15"}
-                  data-plasmic-override={overrides.frame15}
-                  className={classNames(projectcss.all, sty.frame15)}
-                >
-                  <div
-                    data-plasmic-name={"vuesaxBoldArrowDown"}
-                    data-plasmic-override={overrides.vuesaxBoldArrowDown}
-                    className={classNames(
-                      projectcss.all,
-                      sty.vuesaxBoldArrowDown
-                    )}
-                  >
-                    <div
-                      data-plasmic-name={"vuesaxBoldArrowDown2"}
-                      data-plasmic-override={overrides.vuesaxBoldArrowDown2}
-                      className={classNames(
-                        projectcss.all,
-                        sty.vuesaxBoldArrowDown2
-                      )}
-                    >
-                      <ArrowDownIcon
-                        className={classNames(projectcss.all, sty.svg__dIssA)}
-                        role={"img"}
-                      />
-                    </div>
-                  </div>
-                  <div
-                    className={classNames(
-                      projectcss.all,
-                      projectcss.__wab_text,
-                      sty.text__ygbwx
-                    )}
-                  >
-                    {"Nokindow"}
-                  </div>
-                </div>
-                <div
-                  className={classNames(
-                    projectcss.all,
-                    projectcss.__wab_text,
-                    sty.text___3YcY0
-                  )}
-                >
-                  {"Nokindow@gmail.com"}
-                </div>
-              </div>
-              <PlasmicImg__
-                alt={""}
-                className={classNames(sty.img__scsZ7)}
-                displayHeight={"48px"}
-                displayMaxHeight={"none"}
-                displayMaxWidth={"100%"}
-                displayMinHeight={"0"}
-                displayMinWidth={"0"}
-                displayWidth={"48px"}
-                loading={"lazy"}
-                src={{
-                  src: "/plasmic/website_starter/images/ellipse2.svg",
-                  fullWidth: 48,
-                  fullHeight: 48,
-                  aspectRatio: undefined
-                }}
-              />
-            </div>
-          </div>
-        </div>
-        <div className={classNames(projectcss.all, sty.freeBox__njSxs)}>
-          <div
-            data-plasmic-name={"empty1"}
-            data-plasmic-override={overrides.empty1}
-            className={classNames(projectcss.all, sty.empty1)}
-          />
+        <Header2
+          data-plasmic-name={"header2"}
+          data-plasmic-override={overrides.header2}
+          className={classNames("__wab_instance", sty.header2)}
+        />
 
-          <div
-            className={classNames(
-              projectcss.all,
-              projectcss.__wab_text,
-              sty.text___4BrGt
-            )}
-          >
-            {"This section is empty"}
-          </div>
-          <div
-            className={classNames(
-              projectcss.all,
-              projectcss.__wab_text,
-              sty.text__kC6Cx
-            )}
-          >
-            {"Click Create to display the information"}
-          </div>
-          <div
-            data-plasmic-name={"frame21"}
-            data-plasmic-override={overrides.frame21}
-            className={classNames(projectcss.all, sty.frame21)}
-          >
-            <div
-              data-plasmic-name={"vuesaxLinearAdd3"}
-              data-plasmic-override={overrides.vuesaxLinearAdd3}
-              className={classNames(projectcss.all, sty.vuesaxLinearAdd3)}
-            >
-              <div
-                data-plasmic-name={"vuesaxLinearAdd4"}
-                data-plasmic-override={overrides.vuesaxLinearAdd4}
-                className={classNames(projectcss.all, sty.vuesaxLinearAdd4)}
-              >
-                <AddIcon
-                  className={classNames(projectcss.all, sty.svg__n92Wk)}
-                  role={"img"}
-                />
-              </div>
-            </div>
-            <div
-              className={classNames(
-                projectcss.all,
-                projectcss.__wab_text,
-                sty.text__l0Uh
-              )}
-            >
-              {"Create"}
-            </div>
-          </div>
-          <Category
-            data-plasmic-name={"category"}
-            data-plasmic-override={overrides.category}
-            className={classNames("__wab_instance", sty.category)}
-          />
-
-          <div
-            data-plasmic-name={"frame47"}
-            data-plasmic-override={overrides.frame47}
-            className={classNames(projectcss.all, sty.frame47)}
-          >
-            <HeaderTable
-              data-plasmic-name={"headerTable"}
-              data-plasmic-override={overrides.headerTable}
-              className={classNames("__wab_instance", sty.headerTable)}
-            />
-
-            <div
-              data-plasmic-name={"frame46"}
-              data-plasmic-override={overrides.frame46}
-              className={classNames(projectcss.all, sty.frame46)}
-            >
-              <ItemTable
-                data-plasmic-name={"itemTable"}
-                data-plasmic-override={overrides.itemTable}
-                className={classNames("__wab_instance", sty.itemTable)}
-              />
-            </div>
-          </div>
-        </div>
+        <Main
+          data-plasmic-name={"main"}
+          data-plasmic-override={overrides.main}
+          className={classNames("__wab_instance", sty.main)}
+        />
       </div>
     </div>
   ) as React.ReactElement | null;
@@ -736,131 +507,56 @@ const PlasmicDescendants = {
     "frame11",
     "frame14",
     "logo",
+    "img",
     "frame12",
     "menuItem2",
     "frame13",
     "frame6",
-    "frame8",
+    "button3",
     "frame10",
     "frame7",
     "vuesaxLinearLogout",
     "vuesaxLinearLogout2",
-    "frame19",
-    "frame20",
-    "vuesaxLinearSearchNormal",
-    "vuesaxLinearSearchNormal2",
-    "frame18",
-    "frame9",
-    "vuesaxLinearAdd",
-    "vuesaxLinearAdd2",
-    "frame17",
-    "frame16",
-    "frame15",
-    "vuesaxBoldArrowDown",
-    "vuesaxBoldArrowDown2",
-    "empty1",
-    "frame21",
-    "vuesaxLinearAdd3",
-    "vuesaxLinearAdd4",
-    "category",
-    "frame47",
-    "headerTable",
-    "frame46",
-    "itemTable"
+    "header2",
+    "main"
   ],
   frame11: [
     "frame11",
     "frame14",
     "logo",
+    "img",
     "frame12",
     "menuItem2",
     "frame13",
     "frame6",
-    "frame8",
+    "button3",
     "frame10",
     "frame7",
     "vuesaxLinearLogout",
     "vuesaxLinearLogout2"
   ],
-  frame14: ["frame14", "logo", "frame12", "menuItem2"],
-  logo: ["logo"],
+  frame14: ["frame14", "logo", "img", "frame12", "menuItem2"],
+  logo: ["logo", "img"],
+  img: ["img"],
   frame12: ["frame12", "menuItem2"],
   menuItem2: ["menuItem2"],
   frame13: [
     "frame13",
     "frame6",
-    "frame8",
+    "button3",
     "frame10",
     "frame7",
     "vuesaxLinearLogout",
     "vuesaxLinearLogout2"
   ],
-  frame6: ["frame6", "frame8"],
-  frame8: ["frame8"],
+  frame6: ["frame6", "button3"],
+  button3: ["button3"],
   frame10: ["frame10", "frame7", "vuesaxLinearLogout", "vuesaxLinearLogout2"],
   frame7: ["frame7", "vuesaxLinearLogout", "vuesaxLinearLogout2"],
   vuesaxLinearLogout: ["vuesaxLinearLogout", "vuesaxLinearLogout2"],
   vuesaxLinearLogout2: ["vuesaxLinearLogout2"],
-  frame19: [
-    "frame19",
-    "frame20",
-    "vuesaxLinearSearchNormal",
-    "vuesaxLinearSearchNormal2",
-    "frame18",
-    "frame9",
-    "vuesaxLinearAdd",
-    "vuesaxLinearAdd2",
-    "frame17",
-    "frame16",
-    "frame15",
-    "vuesaxBoldArrowDown",
-    "vuesaxBoldArrowDown2"
-  ],
-  frame20: ["frame20", "vuesaxLinearSearchNormal", "vuesaxLinearSearchNormal2"],
-  vuesaxLinearSearchNormal: [
-    "vuesaxLinearSearchNormal",
-    "vuesaxLinearSearchNormal2"
-  ],
-  vuesaxLinearSearchNormal2: ["vuesaxLinearSearchNormal2"],
-  frame18: [
-    "frame18",
-    "frame9",
-    "vuesaxLinearAdd",
-    "vuesaxLinearAdd2",
-    "frame17",
-    "frame16",
-    "frame15",
-    "vuesaxBoldArrowDown",
-    "vuesaxBoldArrowDown2"
-  ],
-  frame9: ["frame9", "vuesaxLinearAdd", "vuesaxLinearAdd2"],
-  vuesaxLinearAdd: ["vuesaxLinearAdd", "vuesaxLinearAdd2"],
-  vuesaxLinearAdd2: ["vuesaxLinearAdd2"],
-  frame17: [
-    "frame17",
-    "frame16",
-    "frame15",
-    "vuesaxBoldArrowDown",
-    "vuesaxBoldArrowDown2"
-  ],
-  frame16: [
-    "frame16",
-    "frame15",
-    "vuesaxBoldArrowDown",
-    "vuesaxBoldArrowDown2"
-  ],
-  frame15: ["frame15", "vuesaxBoldArrowDown", "vuesaxBoldArrowDown2"],
-  vuesaxBoldArrowDown: ["vuesaxBoldArrowDown", "vuesaxBoldArrowDown2"],
-  vuesaxBoldArrowDown2: ["vuesaxBoldArrowDown2"],
-  empty1: ["empty1"],
-  frame21: ["frame21", "vuesaxLinearAdd3", "vuesaxLinearAdd4"],
-  vuesaxLinearAdd3: ["vuesaxLinearAdd3", "vuesaxLinearAdd4"],
-  vuesaxLinearAdd4: ["vuesaxLinearAdd4"],
-  category: ["category"],
-  frame47: ["frame47", "headerTable", "frame46", "itemTable"],
-  headerTable: ["headerTable"],
-  frame46: ["frame46", "itemTable"],
-  itemTable: ["itemTable"]
+  header2: ["header2"],
+  main: ["main"]
 } as const;
 type NodeNameType = keyof typeof PlasmicDescendants;
 type DescendantsType<T extends NodeNameType> =
@@ -870,37 +566,18 @@ type NodeDefaultElementType = {
   frame11: "div";
   frame14: "div";
   logo: "div";
+  img: typeof PlasmicImg__;
   frame12: "div";
   menuItem2: typeof MenuItem2;
   frame13: "div";
   frame6: "div";
-  frame8: "div";
+  button3: typeof Button;
   frame10: "div";
   frame7: "div";
   vuesaxLinearLogout: "div";
   vuesaxLinearLogout2: "div";
-  frame19: "div";
-  frame20: "div";
-  vuesaxLinearSearchNormal: "div";
-  vuesaxLinearSearchNormal2: "div";
-  frame18: "div";
-  frame9: "div";
-  vuesaxLinearAdd: "div";
-  vuesaxLinearAdd2: "div";
-  frame17: "div";
-  frame16: "div";
-  frame15: "div";
-  vuesaxBoldArrowDown: "div";
-  vuesaxBoldArrowDown2: "div";
-  empty1: "div";
-  frame21: "div";
-  vuesaxLinearAdd3: "div";
-  vuesaxLinearAdd4: "div";
-  category: typeof Category;
-  frame47: "div";
-  headerTable: typeof HeaderTable;
-  frame46: "div";
-  itemTable: typeof ItemTable;
+  header2: typeof Header2;
+  main: typeof Main;
 };
 
 type ReservedPropsType = "variants" | "args" | "overrides";
@@ -914,7 +591,9 @@ type NodeComponentProps<T extends NodeNameType> =
     variants?: PlasmicSideBar__VariantsArgs;
     args?: PlasmicSideBar__ArgsType;
     overrides?: NodeOverridesType<T>;
-  } & Omit<PlasmicSideBar__VariantsArgs, ReservedPropsType> & // Specify variants directly as props
+  } &
+    // Specify variants directly as props
+    Omit<PlasmicSideBar__VariantsArgs, ReservedPropsType> &
     // Specify args directly as props
     Omit<PlasmicSideBar__ArgsType, ReservedPropsType> &
     // Specify overrides for each element directly as props
@@ -966,37 +645,18 @@ export const PlasmicSideBar = Object.assign(
     frame11: makeNodeComponent("frame11"),
     frame14: makeNodeComponent("frame14"),
     logo: makeNodeComponent("logo"),
+    img: makeNodeComponent("img"),
     frame12: makeNodeComponent("frame12"),
     menuItem2: makeNodeComponent("menuItem2"),
     frame13: makeNodeComponent("frame13"),
     frame6: makeNodeComponent("frame6"),
-    frame8: makeNodeComponent("frame8"),
+    button3: makeNodeComponent("button3"),
     frame10: makeNodeComponent("frame10"),
     frame7: makeNodeComponent("frame7"),
     vuesaxLinearLogout: makeNodeComponent("vuesaxLinearLogout"),
     vuesaxLinearLogout2: makeNodeComponent("vuesaxLinearLogout2"),
-    frame19: makeNodeComponent("frame19"),
-    frame20: makeNodeComponent("frame20"),
-    vuesaxLinearSearchNormal: makeNodeComponent("vuesaxLinearSearchNormal"),
-    vuesaxLinearSearchNormal2: makeNodeComponent("vuesaxLinearSearchNormal2"),
-    frame18: makeNodeComponent("frame18"),
-    frame9: makeNodeComponent("frame9"),
-    vuesaxLinearAdd: makeNodeComponent("vuesaxLinearAdd"),
-    vuesaxLinearAdd2: makeNodeComponent("vuesaxLinearAdd2"),
-    frame17: makeNodeComponent("frame17"),
-    frame16: makeNodeComponent("frame16"),
-    frame15: makeNodeComponent("frame15"),
-    vuesaxBoldArrowDown: makeNodeComponent("vuesaxBoldArrowDown"),
-    vuesaxBoldArrowDown2: makeNodeComponent("vuesaxBoldArrowDown2"),
-    empty1: makeNodeComponent("empty1"),
-    frame21: makeNodeComponent("frame21"),
-    vuesaxLinearAdd3: makeNodeComponent("vuesaxLinearAdd3"),
-    vuesaxLinearAdd4: makeNodeComponent("vuesaxLinearAdd4"),
-    category: makeNodeComponent("category"),
-    frame47: makeNodeComponent("frame47"),
-    headerTable: makeNodeComponent("headerTable"),
-    frame46: makeNodeComponent("frame46"),
-    itemTable: makeNodeComponent("itemTable"),
+    header2: makeNodeComponent("header2"),
+    main: makeNodeComponent("main"),
 
     // Metadata about props expected for PlasmicSideBar
     internalVariantProps: PlasmicSideBar__VariantProps,
